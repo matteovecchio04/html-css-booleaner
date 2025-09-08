@@ -21,12 +21,14 @@ h1{
 }
 
 .w-25{
+    margin: 0;
     padding: 0;
     width: 25%;
     color: white;
 }
 
 .w-50{
+    margin: 0;
     padding: 0;
     width: 50%;
     color: white;
@@ -42,4 +44,22 @@ thead{
 
 .riga2{
     background-color: white;
+}
+
+.interest{
+    color: gray;
+}
+
+.monitor1{
+    background-image: url(../assets/img/monitor.jpg);
+    width: 200px;
+    height: 200px;
+    margin-top: 10px;
+}
+
+.monitor2{
+    background-image: url(../assets/img/graph.jpg);
+    width: 200px;
+    height: 200px;
+    margin-top: 10px;
 }
