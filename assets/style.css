@@ -65,3 +65,11 @@ thead{
     margin-top: 10px;
     color: white;
 }
+
+.author{
+    color: #21a9e5;
+}
+
+.highlight{
+    background-color: yellow;
+}
