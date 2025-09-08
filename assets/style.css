@@ -14,6 +14,7 @@ body{
 main{
     margin: 0 auto ;
     width: 80%;
+    margin-bottom: 20px;
 }
 
 h1{
@@ -35,11 +36,11 @@ h1{
 }
 
 thead{
-    background-color: #4ea0ff;
+    background-color: #21a9e5;
 }
 
 .riga{
-    background-color: #21a9e5;
+    background-color: #b1e4f2;
 }
 
 .riga2{
@@ -72,4 +73,10 @@ thead{
 
 .highlight{
     background-color: yellow;
+}
+
+footer{
+    margin: 0 auto ;
+    width: 80%;
+    margin-bottom: 20px;
 }
