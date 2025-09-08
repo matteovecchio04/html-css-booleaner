@@ -1,0 +1,21 @@
+header{
+    background-image: url(../assets/img/pattern.png);
+    background-color: aqua;
+    background-size: 300px;
+    padding-top: 80px;
+    height: 100px;
+    padding-left: 100px;
+}
+
+body{
+    margin: 0;
+}
+
+main{
+    margin: 0 auto ;
+    width: 80%;
+}
+
+h1{
+    margin-bottom: 0;
+}
