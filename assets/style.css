@@ -1,6 +1,6 @@
 header{
     background-image: url(../assets/img/pattern.png);
-    background-color: aqua;
+    background-color: #4ea0ff;
     background-size: 300px;
     padding-top: 80px;
     height: 100px;
@@ -18,4 +18,28 @@ main{
 
 h1{
     margin-bottom: 0;
+}
+
+.w-25{
+    padding: 0;
+    width: 25%;
+    color: white;
+}
+
+.w-50{
+    padding: 0;
+    width: 50%;
+    color: white;
+}
+
+thead{
+    background-color: #4ea0ff;
+}
+
+.riga{
+    background-color: #21a9e5;
+}
+
+.riga2{
+    background-color: white;
 }
