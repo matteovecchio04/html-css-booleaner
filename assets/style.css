@@ -2,6 +2,7 @@ header{
     background-image: url(../assets/img/pattern.png);
     background-color: #4ea0ff;
     background-size: 300px;
+    background-attachment: fixed;
     padding-top: 80px;
     height: 100px;
     padding-left: 100px;
@@ -35,8 +36,13 @@ h1{
     color: white;
 }
 
+table{
+    border-collapse: collapse;
+}
+
 thead{
     background-color: #21a9e5;
+    text-align: left;
 }
 
 .riga{
